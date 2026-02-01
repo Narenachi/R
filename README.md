@@ -145,7 +145,7 @@ Dane_Dzieci |>
 
 ```r
 # 3. WYLICZYĆ STATYSTYKI OPISOWE DLA WSZYSTKICH ZMIENNYCH
-Polecenie_3 <- list(
+Polecenie_3 <- list (
   # STATYSTYKI OPISOWE OGÓLNE
   liczebnosc = Dane_Dzieci |> count(),
   plec = Dane_Dzieci |> freq_table(plec),
